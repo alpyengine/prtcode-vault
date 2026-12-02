@@ -35,3 +35,5 @@ fecha,version,num_resultados,top1,top2,top3,top4,top5,notas
 2026-11-30,v7a,9,SHAK,BLCO,GXO,ITT,SN,Día 18. v7a captura DIS y BIP. v8 da 3 operables (SN, DIS, MSI).
 2026-12-01,v6,30,NET,EL,U,YOU,BAM,Día 19. Evaluación Día 15: BOX y BIP dan WINs para ambas versiones.
 2026-12-01,v7a,14,DIS,ZIM,AXTA,UPS,CMG,Día 19. v8 coincide plenamente con v7a (UPS, ITT, LOW).
+2026-12-02,v6,37,BHVN,PINS,NET,NCLH,KNTK,Día 20. Evaluación Día 16: Día tranquilo, casi todo FLAT. LOSS en TSN y BOX.
+2026-12-02,v7a,15,BHVN,PINS,BAM,ZIM,TRP,Día 20. v8 nos da 4 valores, repitiendo ITT y UPS.
