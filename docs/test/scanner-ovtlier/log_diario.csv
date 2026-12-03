@@ -37,3 +37,5 @@ fecha,version,num_resultados,top1,top2,top3,top4,top5,notas
 2026-12-01,v7a,14,DIS,ZIM,AXTA,UPS,CMG,Día 19. v8 coincide plenamente con v7a (UPS, ITT, LOW).
 2026-12-02,v6,37,BHVN,PINS,NET,NCLH,KNTK,Día 20. Evaluación Día 16: Día tranquilo, casi todo FLAT. LOSS en TSN y BOX.
 2026-12-02,v7a,15,BHVN,PINS,BAM,ZIM,TRP,Día 20. v8 nos da 4 valores, repitiendo ITT y UPS.
+2026-12-03,v6,39,BE,BEPC,IBM,BN,BAH,Día 21. Evaluación Día 17: GME y ALH dan WINs. ITT rompe 231 y no hace pullback.
+2026-12-03,v7a,21,PINS,ITT,BAM,PK,SARO,Día 21. ITT se consolida como nº1 del v8 con ADX 33.78.
