@@ -1,4 +1,4 @@
-<!-- scanner-atr-trailing.md · v1.2 · 2026-10-18 -->
+<!-- scanner-atr-trailing.md · v1.3 · 2026-12-03 -->
 
 # Scanner ATR Trailing (Vervoort) — ficha / especificación
 
@@ -6,9 +6,9 @@
 |---|---|
 | Plataforma | ProRealTime · ProScreener |
 | Fichero | `screeners/scanner-atr-trailing/scanner-atr-trailing.prs` |
-| Versión | v1.2 |
+| Versión | v1.2 (vigente) · v1.3 archivada sin uso |
 | Estado | Validado (PRT-001 cerrada 2026-10-18) |
-| Decisiones | `docs/decisions/ADR-0001-scanner-atr-trailing-diseno.md` · `ADR-0002-senal1-confirmacion.md` |
+| Decisiones | `docs/decisions/ADR-0001-scanner-atr-trailing-diseno.md` · `ADR-0002-senal1-confirmacion.md` · `ADR-0005-scanner-atr-trailing-diseno.md` |
 | Tag | `scanner-atr-trailing-prt/v1.2.0` |
 
 ## Propósito
@@ -21,6 +21,19 @@ Revisar cada sábado la watchlist de valores estudiados y marcar los que dan una
 2. Dos copias guardadas en ProRealTime: `scanner-atr-trailing ETF` (`isETF = 1`) sobre la lista de ETF, y `scanner-atr-trailing ACC` (`isETF = 0`) sobre la de acciones.
 3. Sábado: `semanaCerrada = 1`. Entre semana: `semanaCerrada = 0`.
 4. Orden: columna `Dist52W`, valores más bajos primero (lo más cerca del máximo arriba).
+
+## Variante v1.3 (archivada, sin uso)
+
+| Campo | Valor |
+|---|---|
+| Fichero | `screeners/scanner-atr-trailing/scanner-atr-trailing-v1.3.prs` |
+| Señales | Solo la pérdida del muro (señal 4 de la v1.2). `Senal` = 1 |
+| Columnas | `Senal`, `DistMuro` % = (cierre − muro) / muro, `Dist52W` % |
+| Parámetros | `semanaCerrada`. `isETF` comentado |
+| Validación | PRT-002: 22 de 22 coincidencias |
+| Motivo del archivo | La pérdida del muro no forma parte de la salida de sistema (ADR-0005) |
+
+El resto de esta ficha describe la v1.2.
 
 ## Método base
 
@@ -113,3 +126,4 @@ Las señales diarias (2 y 3) se comprueban en el gráfico durante la validación
 | v1.0 | 2026-10-18 | Primera versión: 4 señales, 3 columnas, línea de 6 preparada |
 | v1.1 | 2026-10-18 | Cálculos de la versión 6 col comentados (`REM [6COL]`): PRT no admite variables sin usar |
 | v1.2 | 2026-10-18 | Señal 1 = confirmación la semana siguiente al cruce, con el cuerpo sobre el muro antiguo (ADR-0002) |
+| v1.3 | 2026-12-03 | Variante con solo la pérdida del muro, en fichero aparte. Archivada sin uso (ADR-0005) |
