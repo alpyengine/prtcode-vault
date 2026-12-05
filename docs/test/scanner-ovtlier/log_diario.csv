@@ -39,3 +39,5 @@ fecha,version,num_resultados,top1,top2,top3,top4,top5,notas
 2026-12-02,v7a,15,BHVN,PINS,BAM,ZIM,TRP,Día 20. v8 nos da 4 valores, repitiendo ITT y UPS.
 2026-12-03,v6,39,BE,BEPC,IBM,BN,BAH,Día 21. Evaluación Día 17: GME y ALH dan WINs. ITT rompe 231 y no hace pullback.
 2026-12-03,v7a,21,PINS,ITT,BAM,PK,SARO,Día 21. ITT se consolida como nº1 del v8 con ADX 33.78.
+2026-12-04,v6,54,CALY,TRGP,EAT,LNG,BEPC,Día 22. Último día del test. BOX da un WIN de +8.11%.
+2026-12-04,v7a,26,CALY,LNG,ZIM,PK,TKO,Día 22. Fin del test. Solapamiento Top 10: 5/10. v8: MSI, CP, PG.
