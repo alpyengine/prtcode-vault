@@ -37,6 +37,10 @@
 | Falsos positivos (giro <1d) | 30% | < 20% de las señales |
 | Calidad del top 5 | 30% | mejor retorno medio a 5d que v6 |
 
-## Decisión final
+## Decisión final (Cerrado el 2026-12-04)
+
 - v7a gana en >=2 de las 3 métricas con peso -> promocionar a v7 (sobrescribir `scanner-ovtlier.prs`).
 - Empate o v6 gana -> archivar v7a en `_archive/`.
+
+**RESULTADO DEL TEST:** v7a ha ganado en las 3 métricas ponderadas (Follow-through, Falsos Positivos y Calidad del Top 5).
+**ACCIÓN TOMADA:** v7a se promociona como la versión oficial. v6 se archiva. Los detalles analíticos completos están documentados en `INFORME_FINAL.md`.
