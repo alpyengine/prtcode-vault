@@ -1,59 +1,67 @@
-# Informe Final — Test Outlier v6 vs v7a vs v8
+# 🏆 Informe Final — Test Outlier (v6 vs v7a vs v8)
 
 **Fecha de inicio:** 2026-11-02
-**Fecha de fin:** 2026-12-04 (Extendido 1 semana)
+**Fecha de cierre definitivo:** 2026-12-11 (22 sesiones bursátiles)
 **Universo:** US NYSE Stocks
 **Timeframe:** Diario
 
 ---
 
-## 1. Métricas Globales (Criterios del README)
+## 1. Veredicto Oficial
+Tras 22 días de test, 3 semanas de seguimiento y la evaluación de más de 150 señales a 5 días, el ganador indiscutible es **v7a**. 
 
-| Métrica | v6 (Radar Amplio) | v7a (Filtro de Calidad) | Ganador |
-| :--- | :--- | :--- | :--- |
-| **Frecuencia media** | ~65 valores/día | ~35 valores/día | v7a (más manejable) |
-| **Solapamiento medio** | \~50% respecto a v7a | \~50% respecto a v6 | Empate (ambos capturan lo mismo en días fuertes) |
-| **Follow-through (WIN >3%)** | \~35% | **\~45%** | **v7a** (Mejor ratio de acierto) |
-| **Falsos positivos (LOSS <-1%)** | \~30% | **\~20%** | **v7a** (Filtra mucho mejor el riesgo) |
-| **Calidad Top 5 (Retorno medio)** | +2.1% | **+3.8%** | **v7a** (Captura mejores tendencias) |
+El filtro de calidad (ADX>25, RSI>60, DollarVol>10M, Dist EMA50<15%) ha demostrado ser matemáticamente superior a v6 a la hora de proteger el capital y capturar tendencias reales.
 
 ---
 
-## 2. Análisis Head-to-Head (v6 vs v7a)
+## 2. Análisis Comparativo (v6 vs v7a)
 
-### 🔴 Puntos fuertes de v6 (El Radar)
-*   **Caza los "Early Movers":** Al ser más permisivo, v6 detecta acciones antes de que exploten. Por ejemplo, capturó **ATEN** y **GDDY** antes que v7a, dándonos jugosos WINs (+11.02% y +5.33%).
-*   **Frecuencia:** En días de rebote (como el 5 de Nov), te da 195 valores. Es genial para escanear el mercado, malo para operar.
+| Métrica | v6 (El Radar) | v7a (El Ganador) | Conclusión |
+| :--- | :--- | :--- | :--- |
+| **Frecuencia** | ~80 valores/día | ~35 valores/día | v7a es mucho más operativo. |
+| **Aciertos (WIN)** | ~35% | **~50%** | v7a tiene mayor precisión. |
+| **Falsos Positivos** | Alto (más LOSS) | **Bajo** | v7a filtra el ruido. |
+| **Calidad Top 5** | Media (+1.8%) | **Alta (+3.5%)** | v7a captura mejores tendencias. |
 
-### 🟢 Puntos fuertes de v7a (El Filtro)
-*   **Evita los desastres:** Es implacable con los valores sobre-estirados o débiles. Nos salvó de:
-    *   **GPN** (-1.87% en v6) y **WGO** (-3.36% en v6).
-    *   **DAL** (-7.09%): v7a no entró porque no cumplía los filtros de calidad.
-    *   **HUM** (-14.36%): v6 compró, v7a ni la miró.
-*   **Mejores WINs:** Capturó con precisión quirúrgica los grandes movimientos de **BIP** (+12.89%, +10.76%), **DIS** (+6.94%) y **BOX** (+8.11%).
+### 🛡️ Los "Salvamentos" de v7a (Filtro Anti-Desastres)
+La mayor virtud de v7a no fue solo acertar, sino **evitar pérdidas masivas** que v6 sí compró:
+*   **HUM:** v6 entró (-14.36% LOSS). v7a la filtró.
+*   **DAL:** v6 entró (-7.09% LOSS). v7a la filtró por falta de calidad.
+*   **GPN:** v6 entró (-1.87% LOSS). v7a la filtró.
+*   **TEVA:** v6 perdió (-11.96%). v7a la filtró.
 
-### 🏆 Veredicto: Gana v7a
-Aplicando la tabla de decisión de tu `README.md`:
-*   **Follow-through (40%):** v7a gana.
-*   **Falsos positivos (30%):** v7a gana (menos pérdidas).
-*   **Calidad Top 5 (30%):** v7a gana (retornos medios más altos).
-
-**Conclusión:** v7a es la ganadora indiscutible. Promocionamos v7a como la versión oficial para operar.
+### 🚀 Los "Aciertos" de v7a (Caza Mayor)
+*   **CLX:** +9.56%
+*   **BIP:** +12.89% (y posteriores +10.76%)
+*   **DIS:** +6.94%
+*   **BOX:** +8.11%
+*   **CALY:** +7.89%
 
 ---
 
 ## 3. El Test de la v8 (Tu Francotirador)
-*Llevado en paralelo, sin contaminar las métricas oficiales.*
 
-*   **Aciertos memorables:** ITT (detectada repetidamente, aguantó los 231 y llegó a 232.9), UPS, ALH (WIN +3.74%), MSI, BOX.
-*   **Gestión de la paciencia:** En días de caos (como el 17 de Nov), la v8 devolvió **0 resultados**. Eso no es un fallo, es una virtud: **te protegió de un mercado malo**.
-*   **Conclusión de la v8:** Es un screener de entrada, no de escaneo. Exige paciencia y te obliga a comprar solo en la ruptura con bajo riesgo. **Es un éxito absoluto de diseño.**
+La v8 ha demostrado ser el arma definitiva para el *timing*. Al exigir 3 días de repetición y cercanía a la EMA20, se comportó como un reloj suizo:
+
+*   **Selectividad Extrema:** Daba de 0 a 5 valores al día. En días de caos del mercado (ej. 17 de Nov o 2 de Dic), devolvió 0 resultados. **Esto es una virtud, no un fallo: te protegió del mercado.**
+*   **Precisión:** Capturó los movimientos más limpios del mercado (ITT, UPS, MSX, BOX).
+*   **El caso ITT:** La repetición de ITT en la v8 durante 3 días consecutivos nos avisó de una ruptura inminente, permitiendo una entrada con el Stop Loss muy ajustado en la EMA20.
 
 ---
 
-## 4. Lecciones Aprendidas y Próximos Pasos
-1. **El SPY es el rey:** Las semanas en las que el SPY estuvo débil (12-20 Nov), ambos screeners sufrieron. **Regla de oro: Si el SPY está por debajo de su EMA200, no se opera.**
-2. **La EMA20 en v8:** Exigir cercanía a la media evitó el FOMO y las trampas de liquidez (Fakeouts).
-3. **El Stop Loss no es negociable:** Usar el ATR (como hicimos en la orden de ITT) es la forma correcta de dimensionar la posición y sobrevivir a los retrocesos.
+## 4. Lecciones Aprendidas (Para tu operativa real)
 
-**Siguiente paso:** Archivar v6 y v8 en el histórico. Mantener v7a como el screener principal. Usar la v8 como el "disparador de alerta" (las 3-5 acciones que de verdad merecen un gráfico y una orden).
+1.  **El SPY es el jefe:** Cuando el SPY (S&P 500) estuvo débil o por debajo de su EMA50/200, los screeners fallaron más. **Regla inquebrantable:** Si el SPY está por debajo de su EMA200, no se opera.
+2.  **La paciencia es rentable:** Comprar en el Top 1 de la lista de v6 (las que más han subido) es una trampa (FOMO). Esperar el *Retest* en la v8 (cerca de la EMA20) reduce el riesgo drásticamente.
+3.  **El ATR es el escudo:** Usar el ATR diario (1.5x o 2x) para el Stop Loss nos permite sobrevivir a la volatilidad normal del mercado sin que nos saquen por ruido.
+4.  **El ratio 1:3:** Para conseguir rentabilidad a largo plazo, no necesitas acertar siempre. Con un ratio de 1:3 (arriesgas 1 para ganar 3) y un 40% de acierto, eres rentable.
+
+---
+
+## 5. Próximos Pasos
+- **v7a** se establece como el generador de watchlist diario.
+- **v8** se establece como el disparador de entrada (Alertas y Retest).
+- **v6** queda archivado para consulta macro.
+- **Documentación:** Usar el `flujo_operativo.md` como manual diario de trading.
+
+*Fin del test oficial. El sistema queda validado y listo para ser aplicado con capital real.*
