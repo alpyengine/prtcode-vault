@@ -1,0 +1,54 @@
+REM ===== PUERTA B - Indicador de comprobacion - v1.0 (03-dic-2026) =====
+REM Misma logica que puerta-b-giro-semanal.prs v1.1, para ver senales pasadas.
+REM ProBuilder (indicador). Grafico Diario, en panel aparte.
+REM SenalB = 1 en las velas donde el ProScreener habria dado senal.
+REM Para la prueba: semanaCerrada = 1 (la vela del viernes da la senal de esa semana).
+REM Con semanaCerrada = 0 la senal se repite de lunes a viernes de la semana siguiente.
+
+REM --- PARAMETROS ---
+semanaCerrada = 1
+atrPer = 14
+multW = 1.5
+volPer = 20
+
+REM --- BLOQUE SEMANAL: linea Vervoort con trinquete ---
+TIMEFRAME(weekly)
+atrW = AverageTrueRange[atrPer](close)
+IF lineW[1] = 0 THEN
+   lineW = close
+ELSIF close > lineW[1] AND close[1] > lineW[1] THEN
+   lineW = MAX(lineW[1], close - multW * atrW)
+ELSIF close < lineW[1] AND close[1] < lineW[1] THEN
+   lineW = MIN(lineW[1], close + multW * atrW)
+ELSIF close > lineW[1] THEN
+   lineW = close - multW * atrW
+ELSE
+   lineW = close + multW * atrW
+ENDIF
+wo = 1 - semanaCerrada
+wkClose = close[wo]
+wkLine = lineW[wo]
+wkBodyLow = MIN(open[wo], close[wo])
+wkPrevClose = close[wo + 1]
+wkPrevLine = lineW[wo + 1]
+wkOldClose = close[wo + 2]
+wkOldLine = lineW[wo + 2]
+
+senalB = wkOldClose <= wkOldLine AND wkPrevClose > wkPrevLine AND wkClose > wkLine AND wkBodyLow > wkOldLine
+
+REM --- BLOQUE DIARIO: columnas ---
+TIMEFRAME(default)
+atrD = AverageTrueRange[atrPer](close)
+volAvg = Average[volPer](volume)
+IF volAvg > 0 THEN
+   volRel = volume / volAvg
+ELSE
+   volRel = 0
+ENDIF
+IF wkLine > 0 THEN
+   distW = (close - wkLine) / wkLine
+ELSE
+   distW = 0
+ENDIF
+
+RETURN senalB AS "SenalB", atrD AS "ATR14", distW * 100 AS "DistMuro %", volRel AS "VolRel"
