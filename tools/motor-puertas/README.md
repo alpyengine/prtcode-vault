@@ -1,6 +1,6 @@
-<!-- README motor-puertas · v1.1 · 2026-11-13 -->
+<!-- README motor-puertas · v1.2 · 2026-12-13 -->
 
-# Motor de puertas (Python) · v1.1
+# Motor de puertas (Python) · v1.2
 
 Réplica en Python de los backtests de ProRealTime de las puertas A, B, C y D. Es el motor de la Ronda 2 y de la prueba de ETF de Vanguard. Solo usa la librería estándar de Python 3.
 
@@ -15,7 +15,7 @@ Validación: coincide con los informes de ProRealTime (ver `docs/research/RESUME
 | `senales_hoy.py` | Dice qué tickers dan señal en una fecha, con cierre, ATR14 y stop |
 | `test/` | Un CSV de prueba (VGT) y las salidas esperadas |
 
-Versiones: paquete v1.1 · `motor_puertas.py` v1.0 · `ejecutar.py` v1.0 · `senales_hoy.py` v1.0. La v1.1 añade `senales_hoy.py` y `test/`; las señales y las salidas no cambian.
+Versiones: paquete v1.1 · `motor_puertas.py` v1.0 · `ejecutar.py` v1.0 · `senales_hoy.py` v1.1. La v1.2 añade a `senales_hoy.py` la opción `--borde` (B al borde: avisa de la B a menos de `--margen-borde`, por defecto 0,0075 = 0,75 %, de pasar o fallar; sin la opción la salida no cambia; `--csv-borde` la guarda). La v1.1 añade `senales_hoy.py` y `test/`; las señales y las salidas no cambian.
 
 ## Funciones de cada puerta (en la clase `Valor`)
 
