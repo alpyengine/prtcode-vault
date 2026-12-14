@@ -1,5 +1,7 @@
 # Scanners ProRealTime — Documento de referencia
 
+**Versión:** v1.1 · 14-dic-2026 (§9: N1, N2 y N3 archivados; decisión de Alex, chat 6)
+
 **Plataforma:** ProRealTime / ProScreener  
 **Uso:** recordatorio de qué hace cada scanner, para qué sirve, cuándo usarlo y cómo consolidarlos.  
 **Cómo usar este documento:** pégalo al inicio de un chat nuevo y pide revisar un scanner concreto por su nombre. Cada sección es autocontenida.
@@ -260,9 +262,9 @@ Máxima prioridad en la watchlist. Un `13` significa que todas las capas de mome
 | **Bearish Engulfing** | Giro bajista por patrón | Short | Death Cross / Nivel 1 | Conservar si operas cortos por patrón |
 | **Death Cross SMA20/50** | Cambio tendencia bajista | Short | Bearish Engulfing / Nivel 2 | Conservar si operas cortos por tendencia |
 | **Day Trading filter** | Pre-filtro liquidez | Neutro | Ninguno | **No borrar**: utilidad para pegar en otros |
-| **Nivel 1 (Reversal Alert)** | Aviso temprano de giro | Ambos | PRTBands | **Conservar**: alimenta la watchlist del N3 |
-| **Nivel 2 (Trend Change)** | Confirmación estructural | Ambos | ATR Trailing | **Conservar**: valida la estructura del N3 |
-| **Nivel 3 (Quality Score)** | Integrador de alta convicción | Ambos | Todos | **Conservar**: es el disparador final |
+| **Nivel 1 (Reversal Alert)** | Aviso temprano de giro | Ambos | PRTBands | **Archivado (14-dic-2026)**: sin pruebas de ratio. Código conservado |
+| **Nivel 2 (Trend Change)** | Confirmación estructural | Ambos | ATR Trailing | **Archivado (14-dic-2026)**: sin pruebas de ratio. Código conservado |
+| **Nivel 3 (Quality Score)** | Integrador de alta convicción | Ambos | Todos | **Archivado (14-dic-2026)**: repite N1 + N2 y "ADX cayendo" infla las notas. Código conservado |
 
 ---
 
