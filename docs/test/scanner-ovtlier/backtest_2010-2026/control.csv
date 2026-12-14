@@ -1,0 +1,7 @@
+config,pool,n_real,n_azar,pf_real,pf_azar_media,pf_azar_min,pf_azar_max,pf_T1_real,pf_T1_azar,pf_T2_real,pf_T2_azar,media_real,media_azar,aporta
+v6,liquidez,6746,9562,1.28,1.34,1.31,1.37,1.27,1.36,1.32,1.29,0.166,0.195,False
+v6,tendencia,6746,7657,1.28,1.28,1.26,1.31,1.27,1.29,1.32,1.25,0.166,0.166,False
+v7a,liquidez,4679,7548,1.24,1.31,1.27,1.36,1.25,1.33,1.2,1.25,0.142,0.181,False
+v7a,tendencia,4679,6301,1.24,1.26,1.23,1.31,1.25,1.28,1.2,1.22,0.142,0.155,False
+v8_ema9_b5_r1,liquidez,4692,7569,1.26,1.31,1.28,1.36,1.26,1.33,1.25,1.27,0.153,0.182,False
+v8_ema9_b5_r1,tendencia,4692,6310,1.26,1.26,1.24,1.29,1.26,1.27,1.25,1.23,0.153,0.156,False
